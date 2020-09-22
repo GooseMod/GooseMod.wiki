@@ -1,0 +1,1 @@
+Welcome to the GooseMod Wiki, this contains information and details about how it works, how to use it, etc.
