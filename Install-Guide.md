@@ -1,7 +1,13 @@
-As GooseMod is tethered, it is not at all permanent and does not actually modify the Discord client's files or code. The "install" process is actually just activating it until you quit / refresh Discord.
+### Untethered (Update Server Method)
+(0. Remove any old GooseMod installation methods / etc.)
+1. Find your Discord user data directory: Branch refers to the Discord branch you want to mod (eg: canary, ptb), and stable has no suffix
+    - For Linux: `~/.config/discord<branch suffix>/`
+    - For Windows: `%appdata%\discord<branch suffix>\`
+    - For Mac: Not known yet, if you're wanting to test Mac please say in the Discord
+2. There should be a `settings.json`, add the following line to the end of it: Make sure to format the JSON properly (add comma in the previous line)
+```json
+"UPDATE_ENDPOINT": "https://updates.goosemod.tk"
+```
+3. Restart Discord
 
-### (Tethered) Install guide (browser + desktop)
-1. Copy the [contents of the file `dist/index.js` from this repository](https://raw.githubusercontent.com/GooseMod/Injector/master/dist/index.js)
-2. Open DevTools in the browser / web page or desktop app by pressing `Ctrl + Shift + I` - go to the "Console" tab
-3. Paste the contents you copied earlier (in step 1) into the console and press enter
-4. "Install" process complete. Absolutely all changes will be gone on refresh or closure of app, and all noticable / visible changes gone via the GooseMod (quick) uninstall option.
+It should now be installed! If you have any issues you can get help in the help channel of the Discord.
