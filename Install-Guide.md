@@ -6,7 +6,7 @@
     - For Mac: Not known yet, if you're wanting to test Mac please say in the Discord
 2. There should be a `settings.json`, add the following line to the end of it: Make sure to format the JSON properly (add comma in the previous line)
 ```json
-"UPDATE_ENDPOINT": "https://updates.goosemod.tk"
+"UPDATE_ENDPOINT": "https://updates.goosemod.com"
 ```
 3. Restart Discord fully via killing the process (Task Manager, `pkill`, etc.) or quitting via the system tray icon
 
