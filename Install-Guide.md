@@ -1,5 +1,5 @@
 ### Untethered (Update Server Method)
-1. Find your Discord user data directory: Branch refers to the Discord branch you want to mod (eg: canary, ptb), and stable has no suffix
+1. Find your Discord user data directory: Branch refers to the Discord version branch (Stable, Canary, PTB) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<branch suffix>/`
     - For Windows: `%appdata%\discord<branch suffix>\`
     - For Mac: `~/Library/Application Support/discord<branch suffix>/`
