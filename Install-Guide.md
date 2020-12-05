@@ -7,6 +7,6 @@
 ```json
 "UPDATE_ENDPOINT": "https://updates.goosemod.com"
 ```
-3. Restart Discord fully via killing the process (Task Manager, `pkill`, etc.) or quitting via the system tray icon
+3. Restart Discord by quitting via the system tray icon
 
 It should now be installed! If you have any issues you can get help in the help channel of the Discord.
