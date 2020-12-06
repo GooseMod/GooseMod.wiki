@@ -1,4 +1,4 @@
-### Untethered (Update Server Method)
+### Using GooseUpdate (Recommended)
 1. Find your Discord user data directory: Branch refers to the Discord version branch (Stable, Canary, PTB) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<branch suffix>/`
     - For Windows: `%appdata%\discord<branch suffix>\`
