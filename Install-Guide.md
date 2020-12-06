@@ -5,7 +5,7 @@
     - For Mac: `~/Library/Application Support/discord<branch suffix>/`
 2. There should be a `settings.json`, add the following line to the end of it: Make sure to format the JSON properly (add comma in the previous line)
 ```json
-"UPDATE_ENDPOINT": "https://updates.goosemod.com"
+"UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod"
 ```
 3. Restart Discord by quitting via the system tray icon
 
