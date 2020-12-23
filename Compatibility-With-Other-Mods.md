@@ -1,4 +1,4 @@
-## Last Updated: 28th November
+## Last Updated: 23rd December
 
 | Name | Type | Compatibility |
 | -------- | ---- | ------------- |
