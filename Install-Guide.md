@@ -1,12 +1,31 @@
-### Using GooseUpdate (Recommended)
+## GooseUpdate (Recommended)
+
 1. Find your Discord user data directory:<br>`<channel>` refers to the Discord version channel (Stable, Canary, PTB, Development) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<channel>/`
     - For Windows: `%appdata%\discord<channel>\`
     - For Mac: `~/Library/Application Support/discord<channel>/`
-2. There should be a `settings.json`, add the following line to the end of it: Make sure to format the JSON properly (add comma in the previous line)
+2. There should be a `settings.json`, add the following line to the second line of the contents:
 ```json
-"UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod"
+"UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod",
 ```
 3. Restart Discord by quitting via the system tray icon, then opening it again.
 
 GooseMod should now be installed! If you have any issues you can get help in the help channel of the Discord.
+
+### Troubleshooting
+
+1. Make sure your `settings.json` is formatted correctly, here is an example of what the full contents of a file should look like:
+```json
+{
+  "UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod",
+  "BACKGROUND_COLOR": "#202225",
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": false,
+  "WINDOW_BOUNDS": {
+    "x": 2,
+    "y": 22,
+    "width": 1596,
+    "height": 876
+  }
+}
+```
