@@ -4,7 +4,7 @@
     - For Linux: `~/.config/discord<channel>/`
     - For Windows: `%appdata%\discord<channel>\`
     - For Mac: `~/Library/Application Support/discord<channel>/`
-2. There should be a `settings.json`, add the following line to the second line of the contents:
+2. There should be a `settings.json`, add the following line after the first line of the contents (below the `{`):
 ```json
 "UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod",
 ```
