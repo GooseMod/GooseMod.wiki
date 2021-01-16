@@ -1,4 +1,5 @@
 ## GooseUpdate (Recommended)
+> :warning: **If you are using Discord Canary on Windows**: Please look to the last section after completing these steps!
 
 1. Find your Discord user data directory:<br>`<channel>` refers to the Discord version channel (Stable, Canary, PTB, Development) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<channel>/`
@@ -28,4 +29,13 @@ GooseMod should now be installed! If you have any issues you can get help in the
     "height": 876
   }
 }
+```
+
+### :test_tube: Discord Canary on Windows (Updater v2)
+
+Discord recently (mid-December) updated only Canary on Windows to use a new updater. **Support for this is currently experimental.**
+
+Along with the steps above, as with how you added the before line to your `settings.json`, also add:
+```json
+"NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod/",
 ```
