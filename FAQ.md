@@ -1,10 +1,10 @@
 ### Is GooseMod against Discord ToS?
 
-Whilst, yes, client mods are against ToS. The chance you would be banned just for using a client mod with visual changes (not using Discord's API, etc.), is slim. Discord don't (currently) try and prevent / ban users who use client mods. To notice users of most / some client mods, they would have to add special measures to do so, but they probably don't worry / really care about users just using it to change appearance, etc. (like most users).
+Whilst, yes, client mods are against ToS. The chance you would be banned just for using a client mod with visual changes (not using Discord's API, etc.), is slim. Discord doesn't (currently) try and prevent / ban users who use client mods. To notice users of most / some client mods, they would have to add special measures to do so, but they probably don't worry / really care about users just using it to change appearance, etc. (like most users).
 
 ### Is GooseMod compatible with BetterDiscord / Powercord / my favourite mod?
 
-Possibly. We aim for GooseMod to work with other mods but they can change often so compatibility can be iffy. We try actively to not interfere with other mods, as we want users to use everything they want. If you have any compatibility please mention in the Discord so we can try and fix it.
+Likely! We aim for GooseMod to work with other mods but they can change often so compatibility can be iffy. We try actively to not interfere with other mods, as we want users to use everything they want. See [Compatibility with Other Mods](https://github.com/GooseMod/Injector/wiki/Compatibility-With-Other-Mods) for more information.
 
 ### How do you install plugins / themes / etc?
 
