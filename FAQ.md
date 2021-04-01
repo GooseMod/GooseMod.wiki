@@ -18,6 +18,6 @@ Ease of use, primarily. Instead of having to download or clone a plugin or theme
 
 GooseMod is not directly compatible with plugins from other mods and likely require ports (currently), however themes should be very easy. Please mention the plugin or theme you want in #port-requests in our Discord so we can look into it. We love to add more themes and plugins, even if it's something like a random theme someone made which only a few people use.
 
-#### A made a plugin / theme for another mod and I want to port it!
+#### I made a plugin / theme for another mod and I want to port it!
 
 First, well thanks! As GooseMod is still being actively developed, we don't really have good documentation for making your own modules yet. You can look in [our Modules GitHub repository](https://github.com/GooseMod/Modules) for some examples. If you want help / still want to, please mention in our Discord and we will happily help you out.
