@@ -1,4 +1,9 @@
-## GooseUpdate (Recommended)
+## Web Installer (Recommended)
+### [Please click here to go to the GooseUpdate Web Installer, and then select GooseMod in the mod selection menu](https://updates.goosemod.com/#install).
+
+<br>
+
+## Manual (GooseUpdate)
 1. Find your Discord user data directory:<br>`<channel>` refers to the Discord version channel (Stable, Canary, PTB, Development) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<channel>/`
     - For Windows: `%appdata%\discord<channel>\`
