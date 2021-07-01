@@ -1,5 +1,5 @@
 ## Web Installer (Recommended)
-### [Please click here to go to the GooseUpdate Web Installer, and then select GooseMod in the mod selection menu](https://updates.goosemod.com/#install).
+### [Please click here to go to the GooseMod Web Installer](https://goosemod.com/#install).
 
 <br>
 
