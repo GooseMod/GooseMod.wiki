@@ -1,6 +1,6 @@
 ## Windows
 
-1. Find the file `%localappdata%/discord<channel>/app-1.<Y>.<Z>/modules/goose_goosemod-<version>/goose_goosemod/index.js` - replace `<channel>` with your Discord channel (blank for stable, ptb for PTB, canary for canary, etc.), other things you should be able to see yourself
+1. Find the file `%localappdata%/discord<channel>/app-1.?.?/modules/goose_goosemod-?/goose_goosemod/index.js` - replace `<channel>` with your Discord channel (blank for stable, ptb for PTB, canary for canary, etc.), replace `?`s with folders which should be like it
 2. Replace contents with:
 ```js
 (async function() {
