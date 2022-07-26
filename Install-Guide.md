@@ -38,3 +38,6 @@ GooseMod should now be installed! If you have any issues you can get help in the
 2. Make sure your update endpoints are correct, common mistakes:
  - `UPDATE_ENDPOINT` should **not** end with a `/`
  - `NEW_UPDATE_ENDPOINT` **should** end with a `/`
+
+### Uninstalling
+Remove the two added lines mentioned above from your `settings.json`.
